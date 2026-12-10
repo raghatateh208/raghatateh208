@@ -10,10 +10,9 @@
 <img src="https://img.shields.io/badge/DATA_ANALYTICS-071225?style=for-the-badge&logo=databricks&logoColor=70B8FF" />
 <img src="https://img.shields.io/badge/ALWAYS_LEARNING-102B50?style=for-the-badge&logo=github&logoColor=70B8FF" />
 
-<p>
+<p> •
 <a href="https://github.com/raghatateh208">GitHub</a> •
-<a href="https://www.linkedin.com/in/harsha-raghatate-591029397">LinkedIn</a> •
-<a href="mailto:raghatateh208@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/harsha-raghatate-591029397">LinkedIn</a> 
 </p>
 
 </div>
